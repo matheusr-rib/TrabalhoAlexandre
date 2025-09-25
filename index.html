@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Cadastro de Alunos - Simples</title>
+</head>
+<body>
+<h1>Cadastro de Alunos</h1>
+
+<div>
+  <label>Nome <input id="nome"></label><br>
+  <label>RA <input id="ra"></label><br>
+  <label>Idade <input id="idade" type="number"></label><br>
+  <label>Sexo
+    <select id="sexo">
+      <option value="">Selecione</option>
+      <option value="F">F</option>
+      <option value="M">M</option>
+      <option value="O">Outro</option>
+    </select>
+  </label><br>
+  <label>Média <input id="media" type="number" step="0.1" min="0" max="10"></label><br>
+  <button id="btnCadastrar">Cadastrar</button>
+  <button id="btnExemplo">Preencher Exemplo</button>
+  <button id="btnLimpar">Limpar Lista</button>
+</div>
+
+<h2>Relatórios</h2>
+<button id="btnNomeCrescente">Nome Crescente</button>
+<button id="btnRADecrescente">RA Decrescente</button>
+<button id="btnAprovadosNome">Aprovados por Nome</button>
+
+<h2>Buscas</h2>
+<input id="raSeq" placeholder="RA para busca sequencial">
+<button id="btnBuscaSeq">Buscar Sequencial</button><br>
+<input id="raBin" placeholder="RA para busca binária">
+<button id="btnBuscaBin">Buscar Binária</button>
+
+<h2>Lista</h2>
+<table border="1">
+<thead><tr><th>#</th><th>Nome</th><th>RA</th><th>Idade</th><th>Sexo</th><th>Média</th><th>Resultado</th></tr></thead>
+<tbody id="tbody"></tbody>
+</table>
+
+<script src="app.js"></script>
+</body>
+</html>
